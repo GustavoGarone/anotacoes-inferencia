@@ -18,6 +18,13 @@ jobs:
   render-and-publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Setup Tailscale
+        uses: tailscale/github-action@v4
+        with:
+          oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
+          oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
+          tags: tag:ci
+
       - name: Checkout
         uses: actions/checkout@v7.0.1
 
