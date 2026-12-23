@@ -1,10 +1,10 @@
 # Estatísticas Ancilares
 
-Dizemos que $U(\boldsymbol{X}_n)$ é uma [estatística](estatisticas.qmd) ancilar [ao modelo](modelo-estatistico.qmd) se,
+Dizemos que $U(\boldsymbol{X}_n)$ é uma [estatística](../introducao/estatisticas.qmd) ancilar [ao modelo](../introducao/modelo-estatistico.qmd) se,
 e somente se, sua distribuição não depende de "$\theta$".
 
 ## Exemplo 1 (Normal $\rightarrow \chi^2$)
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa)
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa)
 de $X\sim\mathrm{N}(\theta,2),\theta \in \Theta=\mathbb{R}$.
 $$
 U(\boldsymbol{X}_n) = \sum_{i=1}^n \frac{(X_i-\bar{X})^2}{2}\sim \chi^2_{n-1},
@@ -120,7 +120,7 @@ $$
 =\sum_{j=1}^nY_j^2
 \sim\chi^2_n,
 $$
-pela [definição da distribuição qui-quadrado](qui-quadrado.qmd).
+pela [definição da distribuição qui-quadrado](../introducao/qui-quadrado.qmd).
 
 Definindo $\bar{Z}=(\bar{X}-\mu)/\sigma$, temos que
 $$

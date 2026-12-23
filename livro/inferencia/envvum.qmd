@@ -6,13 +6,13 @@ using PythonCall, RCall
 
 # Estimadores não-viciados com variância uniformemente mínima (ENVVUM)
 
-[Estimadores](estimadores.qmd) são [estatísticas](estatisticas.qmd) cujo
+[Estimadores](../introducao/estimadores.qmd) são [estatísticas](../introducao/estatisticas.qmd) cujo
 objetivo é estimar uma
-[quantidade de interesse](quantidade-de-interesse.qmd) $g(\theta)$.
+[quantidade de interesse](../introducao/quantidade-de-interesse.qmd) $g(\theta)$.
 
 Dizemos que $T(\boldsymbol{X}_n)$ é um ENVVUM se, e somente se,
 
-1. $T(\boldsymbol{X}_n)$ é [não-viciado](estimadores.qmd#sec-est-naovies) para $g(\theta)$:
+1. $T(\boldsymbol{X}_n)$ é [não-viciado](../introducao/estimadores.qmd#sec-est-naovies) para $g(\theta)$:
 
 $$
 E_\theta(T(\boldsymbol{X}_n)) = g(\theta), \forall \theta \in \Theta;
@@ -27,10 +27,10 @@ $$
 
 ## Teorema de Lehmann-Scheffé {#sec-teo-ls}
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta$,
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta$,
 $f_\theta$ a função (densidade) de probabilidade de $X$.
 Considere $T(\boldsymbol{X}_n)$ uma [estatística suficiente](estatisticas-suficientes.qmd) e [completa](estatisticas-completas.qmd)
-para o [modelo](modelo-estatistico.qmd) e $S(\boldsymbol{X}_n)$ um estimador não-viciado para $g(\theta)$. Então,
+para o [modelo](../introducao/modelo-estatistico.qmd) e $S(\boldsymbol{X}_n)$ um estimador não-viciado para $g(\theta)$. Então,
 
 $$
 \stackrel{\sim}{T}(\boldsymbol{X}_n) = E_\theta(S(\boldsymbol{X}_n)\lvert T(\boldsymbol{X}_n))
@@ -343,7 +343,7 @@ $$
 T(\boldsymbol{X}_n) = 0
 $$
 
-Ainda assim, em média, (como podemos verificar por [simulação de Monte Carlo](monte-carlo.qmd)), ele estimará $g(\theta)$
+Ainda assim, em média, (como podemos verificar por [simulação de Monte Carlo](../introducao/monte-carlo.qmd)), ele estimará $g(\theta)$
 sem viés com variância uniformemente mínima. Disso, temos que só deveríamos usar o ENVVUM para $n\geq 3$.
 
 ::: {.panel-tabset}

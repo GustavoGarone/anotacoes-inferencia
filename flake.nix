@@ -126,14 +126,14 @@
           EOF
 
           # Create a CLEAN _environment file for Quarto
-          echo "PYTHONPATH=$PYTHONPATH" > _environment
-          echo "R_HOME=$R_HOME" >> _environment
-          echo "LIBR=$LIBR" >> _environment
-          echo "JULIA_PYTHONCALL_EXE=$JULIA_PYTHONCALL_EXE" >> _environment
-          echo "JULIA_CONDAPKG_BACKEND=Null" >> _environment
+          echo "PYTHONPATH=$PYTHONPATH" > livro/_environment
+          echo "R_HOME=$R_HOME" >> livro/_environment
+          echo "LIBR=$LIBR" >> livro/_environment
+          echo "JULIA_PYTHONCALL_EXE=$JULIA_PYTHONCALL_EXE" >> livro/_environment
+          echo "JULIA_CONDAPKG_BACKEND=Null" >> livro/_environment
 
           # Create a YAML fragment with the Nix paths
-          cat <<EOF > _metadata.yml
+          cat <<EOF > livro/_metadata.yml
           julia:
               env:
                   - "PYTHONPATH=$PYTHONPATH"

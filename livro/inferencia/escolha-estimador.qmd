@@ -1,8 +1,8 @@
 # Escolha de Estimadores
 
-O [Erro Quadrático Médio (EQM)](eqm-e-vies.qmd) é o critério para escolher o estimador a ser utilizado.
+O [Erro Quadrático Médio (EQM)](../introducao/eqm-e-vies.qmd) é o critério para escolher o estimador a ser utilizado.
 
-Sejam $T_1(\pmb{X}_n), T_2(\pmb{X}_n)$ estimadores para a [quantidade de interesse](quantidade-de-interesse.qmd).
+Sejam $T_1(\pmb{X}_n), T_2(\pmb{X}_n)$ estimadores para a [quantidade de interesse](../introducao/quantidade-de-interesse.qmd).
 Se $\mathrm{EQM}_\theta(T_1(\pmb{X}_n),g(\theta)) \leq \mathrm{EQM}_\theta(T_2(\pmb{X}_n),g(\theta))$ para cada $\theta \in \Theta$,
 dizemos que $T_1(\pmb{X}_n)$ é melhor que $T_2(\pmb{X}_n)$.
 
@@ -15,6 +15,6 @@ dizemos que $T_2(\pmb{X}_n)$ é inadmissível para $g(\theta)$.
 :::
 
 ::: {.callout-note title="Observação"}
-Note que o [ENVVUM](envvum.qmd) é aquele que tem menor EQM dentre os [estimadores não-viciados](estimadores.qmd#sec-est-naovies).
+Note que o [ENVVUM](envvum.qmd) é aquele que tem menor EQM dentre os [estimadores não-viciados](../introducao/estimadores.qmd#sec-est-naovies).
 :::
 

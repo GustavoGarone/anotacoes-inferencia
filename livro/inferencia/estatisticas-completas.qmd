@@ -1,6 +1,6 @@
 # Estatísticas Completas
 
-Dizemos que $T(\boldsymbol{X}_n)$ é uma [estatística](estatisticas.qmd) completa se, e somente se, toda função real
+Dizemos que $T(\boldsymbol{X}_n)$ é uma [estatística](../introducao/estatisticas.qmd) completa se, e somente se, toda função real
 $h(\cdot)$ cujas esperanças estão definidas e que satisfaz
 $$
 E_\theta(h(T(\boldsymbol{X}_n))) = 0, \forall \theta \in \Theta
@@ -13,7 +13,7 @@ $$
 
 ## Exemplo 1 (Bernoulli, Soma) {#sec-ex-comp-ber}
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim\mathrm{Ber}(\theta)$.
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim\mathrm{Ber}(\theta)$.
 Mostre que $T(\boldsymbol{X}_n) = \sum_{i=1}^n X_i$ é uma estatística completa para o modelo.
 
 ### Resposta
@@ -168,7 +168,7 @@ Portanto, $T(\boldsymbol{X}_n)$ não é completa para o modelo.
 ## Teorema 1 (da relação de ida com estatísticas suficientes minimais)
 
 Toda [estatística suficiente](estatisticas-suficientes.qmd) e completa é também
-[suficiente minimal](estatisticas-suficientes.qmd#sec-sm) para o [modelo estatístico](modelo-estatistico.qmd).
+[suficiente minimal](estatisticas-suficientes.qmd#sec-sm) para o [modelo estatístico](../introducao/modelo-estatistico.qmd).
 
 ## Teorema 2 (da relação de volta com estatísticas suficientes minimais) {#sec-teo-dois-completa}
 

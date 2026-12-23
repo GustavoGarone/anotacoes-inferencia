@@ -6,7 +6,7 @@ using PythonCall, RCall
 
 # Estimação pelo método de momentos (EMM)
 
-Seja $\boldsymbol{X}_n$ uma [a.a.](populacao-e-amostra.qmd#sec-aa) de $X$ tal que
+Seja $\boldsymbol{X}_n$ uma [a.a.](../introducao/populacao-e-amostra.qmd#sec-aa) de $X$ tal que
 $$
 E_\theta (\lvert X \rvert^k) < \infty, k \in \{1,\dots,p\}, \Theta \subseteq \mathbb{R}^p
 $$
@@ -17,7 +17,7 @@ E_\theta(X^k) = \frac{1}{n} \sum^n_{i=1} X_i^k, k = 1, \dots, p.
 $$
 
 Note que a estimação pelo método de momentos *pode não* utilizar toda a
-informação contida na [função de verossimilhança](funcao-verossimilhanca.qmd).
+informação contida na [função de verossimilhança](../introducao/funcao-verossimilhanca.qmd).
 Precisamos conhecer a forma dos primeiros $p$ momentos.
 
 ## Exemplos
@@ -26,7 +26,7 @@ Precisamos conhecer a forma dos primeiros $p$ momentos.
 
 Seja $\boldsymbol{X}_n$ a.a. de $X\sim U(0,\theta), \theta > 0$. Encontre o estimador pelo método de momentos.
 
-Calcule o [EQM](eqm-e-vies.qmd) do [EMV](emv2.qmd) e do estimador obtido pelo
+Calcule o [EQM](../introducao/eqm-e-vies.qmd) do [EMV](emv2.qmd) e do estimador obtido pelo
 método de momentos.
 
 #### Resposta

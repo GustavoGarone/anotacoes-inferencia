@@ -205,7 +205,7 @@ $$
 \mathrm{valor-}p^{(a)} (\boldsymbol{x}_n, \mathcal{H}_0) = P(G \geq T_{\mathcal{H}_0}(\boldsymbol{x}_n))
 $$
 
-Pode-se conduzir [simulações de Monte Carlo](monte-carlo.qmd) para verificar se o tamanho amostral é grande o suficiente
+Pode-se conduzir [simulações de Monte Carlo](../introducao/monte-carlo.qmd) para verificar se o tamanho amostral é grande o suficiente
 para fazer a aproximação assintótica:
 
 1. Gerar os dados sob $\mathcal{H}_0$;

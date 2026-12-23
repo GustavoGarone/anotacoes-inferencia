@@ -212,7 +212,7 @@ obtendo um intervalo de confiança com $n$ graus de liberdade.
 
 Entretanto, aplicamos aqui a construção geral anterior, baseada em $S^2$ e com $n-1$ graus de liberdade, pois ela continua
 sendo exata quando a média é conhecida e será útil também quando ela for desconhecida. A alternativa com média conhecida é
-retomada na discussão de [quantidades pivotais](intervalos-confianca.qmd).
+retomada na discussão de [quantidades pivotais](../inferencia/intervalos-confianca.qmd).
 :::
 
 Podemos concluir que, com uma confiança de $95\%$, a variância está nesse intervalo.

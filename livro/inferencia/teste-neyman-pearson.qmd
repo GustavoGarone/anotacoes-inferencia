@@ -44,7 +44,7 @@ $$
 $$
 em que $\eta$ satisfaz $\pi_{\delta^*}((0,1)) = 5\%$.
 
-A [função de verossimilhança](funcao-verossimilhanca.qmd) é
+A [função de verossimilhança](../introducao/funcao-verossimilhanca.qmd) é
 $$
 \begin{aligned}
 \mathcal{L}_{\boldsymbol{x}_n}(\theta) &= \frac{1}{(\sqrt{2\pi\sigma^2})^n} \cdot \mathrm{Exp}\left\{

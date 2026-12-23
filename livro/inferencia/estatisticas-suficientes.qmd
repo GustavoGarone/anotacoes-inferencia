@@ -1,8 +1,8 @@
 # Estatísticas Suficientes
 
-Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ uma [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta,
-\theta \in \Theta$. Dizemos que uma [estatística](estatisticas.qmd) $T(\boldsymbol{X}_n)$ é suficiente para o
-[modelo estatístico](modelo-estatistico.qmd) se, e somente se, a distribuição da amostra dado que $T(\boldsymbol{X}_n) = t$
+Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ uma [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta,
+\theta \in \Theta$. Dizemos que uma [estatística](../introducao/estatisticas.qmd) $T(\boldsymbol{X}_n)$ é suficiente para o
+[modelo estatístico](../introducao/modelo-estatistico.qmd) se, e somente se, a distribuição da amostra dado que $T(\boldsymbol{X}_n) = t$
 não depende de "$\theta$". Ou seja,
 $$
 \begin{aligned}
@@ -324,7 +324,7 @@ pode depender de "$\theta$" em um conjunto com probabilidade zero.
 
 ## Critério da Fatoração de Neyman-Fisher (Caso Simples) {#sec-crit-fat}
 
-Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ uma [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X \sim f_\theta, \theta \in \Theta \subseteq \mathbb{R}^p$
+Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ uma [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X \sim f_\theta, \theta \in \Theta \subseteq \mathbb{R}^p$
 (sendo as $f_\theta, \theta \in \Theta$ do mesmo "tipo", formalmente, dominadas pela mesma medida), em que $p \in \{1,2,\dots\}$.
 Uma estatística $T(\boldsymbol{X}_n)$ é suficiente para o modelo estatístico se, e somente se, existirem funções
 $h(\cdot): \mathbb{R}^n\rightarrow \mathbb{R}, m(\cdot,\cdot): \mathrm{Im}(T)\times\Theta\rightarrow\mathbb{R}$
@@ -342,7 +342,7 @@ Obs:
 
 3. $f_\theta^{\boldsymbol{X}_n} = f_\theta^{(n)}$ é a função (densidade) de probabilidade da amostra aleatória.
 
-4. Note que a [função de verossimilhança](funcao-verossimilhanca.qmd) é obtida calculando $f_\theta^{\boldsymbol{X}_n}$ na
+4. Note que a [função de verossimilhança](../introducao/funcao-verossimilhanca.qmd) é obtida calculando $f_\theta^{\boldsymbol{X}_n}$ na
 amostra observada, ou seja,
 $$
 L_{\boldsymbol{X}_n}(\theta) =
@@ -354,7 +354,7 @@ $$
 L_{\boldsymbol{X}_n}(\theta) = h(\boldsymbol{X}_n) \cdot
 m(T(\boldsymbol{X}_n),\theta)\; \mathrm{q.c.} \forall \theta \in \Theta
 $$
-em que $\boldsymbol{X}_n = (x_1,\dots,x_n)$ da [amostra observada](populacao-e-amostra.qmd#sec-ao)
+em que $\boldsymbol{X}_n = (x_1,\dots,x_n)$ da [amostra observada](../introducao/populacao-e-amostra.qmd#sec-ao)
 
 ### Prova (caso discreto)
 
@@ -774,7 +774,7 @@ T(\boldsymbol{x}) = \left(
 $$
 em que $T:\mathfrak{X} \rightarrow \mathbb{R}^p$ é uma estatística suficiente minimal ($T(\boldsymbol{X}_n)$) para o modelo estatístico.
 
-Isso trata de *razões entre [funções de verossimilhança](funcao-verossimilhanca.qmd)*.
+Isso trata de *razões entre [funções de verossimilhança](../introducao/funcao-verossimilhanca.qmd)*.
 
 #### Prova
 
@@ -837,7 +837,7 @@ $$
 
 #### Exemplo (Bernoulli) {#sec-ex-teo-um}
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de
 $X\sim\mathrm{Ber}(\theta), \theta \in \Theta = \{0.1,0.5\}$. Encontre uma estatística suficiente minimal.
 
 ##### Resposta
@@ -875,7 +875,7 @@ $$
 
 #### Exemplo (Normal) {#sec-ex-norm-teo-um}
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de
 $X\sim\mathrm{N}(\mu,\sigma^2), \theta = (\mu,\sigma^2) \in \Theta = \{(0,1),(1,1),(0,2)\}$.
 Encontre uma estatística suficiente minimal.
 
@@ -928,7 +928,7 @@ $$
 
 ### Teorema (2 das estatísticas SM) {#sec-teo-dois}
 
-Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta$.
+Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta$.
 Considere $\Theta_0 \subseteq \Theta$ não vazio. Então, se $T(\boldsymbol{X}_n)$ for SM para o modelo reduzido a $\Theta_0$ e
 suficiente para $\Theta$, então será suficiente minimal para $\Theta$.
 
@@ -946,7 +946,7 @@ estatística suficiente para o modelo completo, ou seja, é suficiente minimal p
 
 #### Exemplo (Bernoulli)
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de
 $X\sim\mathrm{Ber}(\theta), \theta \in \Theta = (0,1)$. Mostre que $T(\boldsymbol{X}_n) = \sum X_i$
 é uma estatística suficiente minimal para o modelo.
 
@@ -1024,7 +1024,7 @@ Observe que o espaço paramétrico do modelo completo é $\mathbb{R}\times\mathb
 
 #### Exemplo (Uniforme) {#sec-exunif}
 
-Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de
+Seja $\boldsymbol{X}_n=(X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de
 $X\sim U(0,\theta), \theta \in \Theta = (0,\infty)$. Verifique se $\boldsymbol{X}_{(n)} = \max\{X_1,\dots,X_n\}$ é SM
 para o modelo.
 
