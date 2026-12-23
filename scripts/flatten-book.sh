@@ -32,8 +32,12 @@ find livro -name '*.qmd' -not -path '*/_*' -exec cp -p {} _build/ \;
 # Retira as pastas dos links entre capítulos e da lista em _quarto.yml.
 for pasta in livro/[!_]*/; do
   pasta=$(basename "$pasta")
-  if compgen -G "livro/$pasta/*.qmd" > /dev/null; then
-    sed -i -E "s#\]\((\.\./)?$pasta/([^/()]+\.qmd)#](\2#g; s#\]\(\.\./(index|references)\.qmd#](\1.qmd#g" _build/*.qmd
-    sed -i -E "s#^( *- )$pasta/([^/]+\.qmd)\$#\1\2#" _build/_quarto.yml
-  fi
+  sed -i -E "s#\]\((\.\./)?$pasta/([^/()]+\.qmd)#](\2#g; s#\]\(\.\./(index|references)\.qmd#](\1.qmd#g" _build/*.qmd
+  sed -i -E "s#^( *- )$pasta/([^/]+\.qmd)\$#\1\2#" _build/_quarto.yml
 done
+
+if grep -nE '^ *- .*/[^/]+\.qmd$' _build/_quarto.yml ||
+  grep -nE '\]\([^):]*/[^/():]+\.qmd' _build/*.qmd; then
+  echo "Restaram caminhos com pasta na cópia plana (acima)." >&2
+  exit 1
+fi
