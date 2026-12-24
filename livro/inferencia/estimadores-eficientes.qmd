@@ -1,15 +1,15 @@
 # Estimadores Eficientes
 
-Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador](estimadores.qmd) eficiente para $g(\theta)$ se, e somente se,
+Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador](../introducao/estimadores.qmd) eficiente para $g(\theta)$ se, e somente se,
 
-1. $T(\boldsymbol{X}_n)$ é [não-viesado](estimadores.qmd#sec-est-naovies) para $g(\theta)$.
+1. $T(\boldsymbol{X}_n)$ é [não-viesado](../introducao/estimadores.qmd#sec-est-naovies) para $g(\theta)$.
 
 2. $\mathrm{Var}_\theta(T(\boldsymbol{X}_n)) = \frac{g'(\theta)^2}{I_n(\theta)}, \forall \theta \in \Theta$. Em que $I_n(\theta)$ é
 a [informação de Fisher total](infofisher.qmd).
 
 ## Exemplo (Binomial)
 
-Seja $\boldsymbol{X}_n$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{Bin}(3,\theta), \theta \in \Theta = (0,1)$.
+Seja $\boldsymbol{X}_n$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{Bin}(3,\theta), \theta \in \Theta = (0,1)$.
 
 a-) Verifique se $\frac{\bar{X}}{3} = \frac{1}{n} \sum_{i=1}^n X_i \frac{1}{3}$ é eficiente para $g(\theta) = \theta$.
 
@@ -156,7 +156,7 @@ que, apesar de [ser ENVVUM](envvum.qmd#sec-ex-pois), $T(\boldsymbol{X}_n)$ não 
 
 ## Eficiência assintótica para $g(\theta)$ {#sec-efassin}
 
-Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador assintoticamente](estimadores.qmd#sec-est-naovies-assin) eficiente se, e somente se,
+Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador assintoticamente](../introducao/estimadores.qmd#sec-est-naovies-assin) eficiente se, e somente se,
 
 1. $\lim\limits_{n\rightarrow\infty} E_\theta(T(\boldsymbol{X}_n)) = g(\theta), \forall \theta \in \Theta$.
 

@@ -6,14 +6,14 @@ using PythonCall, RCall
 
 # Intervalos de Confiança - Aprofundamento
 
-Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) e $X \sim f_\theta, \theta \in \Theta$.
+Seja $\boldsymbol{X}_n = (X_1,\dots,X_n)$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) e $X \sim f_\theta, \theta \in \Theta$.
 
-Dizemos que $[I_1(\boldsymbol{X}_n), I_2(\boldsymbol{X}_n)]$ é um [intervalo de confiança](estimador-intervalar.qmd) *exato*
+Dizemos que $[I_1(\boldsymbol{X}_n), I_2(\boldsymbol{X}_n)]$ é um [intervalo de confiança](../introducao/estimador-intervalar.qmd) *exato*
 para $g(\theta)$ com coeficiente de confiança $\gamma \in (0,1)$ se, e somente se:
 $$
 P_\theta\left(I_1(\boldsymbol{X}_n) \leq g(\theta) \leq I_2(\boldsymbol{X}_n)\right) = \gamma, \forall \theta \in \Theta.
 $$
-em que $I_1(\boldsymbol{X}_n), I_2(\boldsymbol{X}_n)$ são [estatísticas](estatisticas.qmd).
+em que $I_1(\boldsymbol{X}_n), I_2(\boldsymbol{X}_n)$ são [estatísticas](../introducao/estatisticas.qmd).
 
 :::{.callout-note title="Observação"}
 Se $P_\theta\left(I_1(\boldsymbol{X}_n) \leq g(\theta) \leq I_2(\boldsymbol{X}_n)\right) \geq \gamma, \forall \theta \in \Theta$,
@@ -383,7 +383,7 @@ Dizemos que $Q(g(\theta), \boldsymbol{X}_n)$ é uma quantidade pivotal aproximad
 3. Existem $a_1, a_2$, que não dependem de $g(\theta)$, tais que $c_1 \leq Q(g(\theta),\boldsymbol{X}_n) \leq c_2 \iff a_1 \leq g(\theta) \leq a_2$.
 Esses valores dependem apenas de $\boldsymbol{X}_n$.
 
-Podemos usar o [TLC](tlc.qmd) para [estimadores](estimadores.qmd):
+Podemos usar o [TLC](../introducao/tlc.qmd) para [estimadores](../introducao/estimadores.qmd):
 
 Se $T(\boldsymbol{X}_n)$ for um estimador para $\theta$ [assintoticamente normal](prop-est.qmd#sec-assinorm), então
 
@@ -445,7 +445,7 @@ $$
 é o erro-padrão do estimador (seu desvio padrão).
 :::
 
-Vamos conferir por [simulações de Monte Carlo](monte-carlo.qmd) e o [método
+Vamos conferir por [simulações de Monte Carlo](../introducao/monte-carlo.qmd) e o [método
 de Newton-Raphson](metodo-nr.qmd)
 
 a) Para $\theta$
@@ -1495,13 +1495,13 @@ então dizemos que $\mathrm{RC}(g(\theta),\gamma)$ tem confiança de pelo menos 
 :::
 
 :::{.callout-note title="Observação"}
-$\mathrm{RC}(g(\theta),\gamma)$ é uma região aleatória que depende apenas da [amostra aleatória](populacao-e-amostra.qmd#sec-aa)
+$\mathrm{RC}(g(\theta),\gamma)$ é uma região aleatória que depende apenas da [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa)
 e do coeficiente $\gamma$
 :::
 
 ### Construção da Região de Confiança
 
-Seja $\hat{\theta}(\boldsymbol{X}_n)$ um [estimador](estimadores.qmd) para "$\theta$" tal que
+Seja $\hat{\theta}(\boldsymbol{X}_n)$ um [estimador](../introducao/estimadores.qmd) para "$\theta$" tal que
 
 1.
 $$

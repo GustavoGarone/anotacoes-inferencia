@@ -33,26 +33,33 @@ julia --threads auto --project=. -e 'using Pkg; Pkg.instantiate(); Pkg.build("RC
 Para visualizar apenas a versão HTML durante a edição:
 
 ```bash
+cd livro
 quarto preview --to html
 ```
 
 Para gerar todos os formatos configurados:
 
 ```bash
-quarto render
+bash scripts/render-book.sh
 ```
 
-Os resultados são gravados em `_book/`. Esse diretório e os demais artefatos
-de renderização não fazem parte do controle de versão.
+Os resultados são gravados em `_build/_book/`. Esse diretório e os demais
+artefatos de renderização não fazem parte do controle de versão.
+
+O script renderiza uma cópia do livro sem subpastas, para que as URLs publicadas
+não dependam da organização das fontes. No `quarto preview`, os endereços locais
+incluem a pasta da parte.
 
 ## Organização do repositório
 
-- Os capítulos `.qmd` ficam na raiz para preservar os endereços publicados e
-  simplificar as referências entre capítulos.
-- `assets/images/` contém imagens editoriais, como capa e favicon.
-- `bibliography/` contém a base BibTeX e o estilo CSL.
-- `styles/` contém os estilos dos formatos HTML claro e escuro.
-- `_extensions/` contém extensões Quarto usadas pelo livro.
+- `livro/` é o projeto Quarto, com `_quarto.yml`, prefácio e referências.
+  - `livro/introducao/` contém a parte *Introdução à Inferência Frequentista*.
+  - `livro/inferencia/` contém a parte *Inferência Frequentista*.
+  - `livro/assets/images/` contém imagens editoriais, como capa e favicon.
+  - `livro/bibliography/` contém a base BibTeX e o estilo CSL.
+  - `livro/styles/` contém os estilos dos formatos HTML claro e escuro.
+  - `livro/_extensions/` contém extensões Quarto usadas pelo livro.
+- `scripts/` contém os scripts de renderização usados pelos workflows.
 - `Project.toml`, `Manifest.toml`, `flake.nix` e `flake.lock` fixam o ambiente
   computacional.
 - `.github/workflows/` verifica pull requests e publica mudanças de `main`.

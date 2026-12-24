@@ -405,7 +405,7 @@ $$
 \end{aligned}
 $$
 
-## [Modelo estatístico](./modelo-estatistico.qmd)
+## [Modelo estatístico](../introducao/modelo-estatistico.qmd)
 
 Dizemos que $\boldsymbol{X} = \left(\begin{array}{c} X_1 \\ \vdots \\ X_d \end{array}\right)$ é um vetor aleatório
 populacional normal multivariado se $\boldsymbol{X} \sim N_d(\boldsymbol{\mu}, \Sigma)$, em que o vetor de parâmetros
@@ -433,7 +433,7 @@ $$
 \left(\begin{array}{c} \sigma_{11} \\ \sigma_{12} \\ \sigma_{22} \end{array}\right)
 $$
 
-## [Amostra aleatória](populacao-e-amostra.qmd#sec-aa) de uma normal multivariada
+## [Amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de uma normal multivariada
 
 Dizemos que $\boldsymbol{X}_1,\dots, \boldsymbol{X}_n$ é uma amostra aleatória de $\boldsymbol{X} \sim N_d(\boldsymbol{\mu}, \Sigma)$ se,
 e somente se, $\boldsymbol{X}_1,\dots,\boldsymbol{X}_n$ são independentes e $\boldsymbol{X}_i \sim N_d(\boldsymbol{\mu}, \Sigma), i = 1, \dots, n$.
@@ -444,7 +444,7 @@ $$
 $$
 :::
 
-## [Função de verossimilhança](funcao-verossimilhanca.qmd)
+## [Função de verossimilhança](../introducao/funcao-verossimilhanca.qmd)
 
 Seja $\boldsymbol{X}^*$ a.a. de $\boldsymbol{X} \sim N_d(\boldsymbol{\mu}, \Sigma)$, em que
 $$
@@ -609,7 +609,7 @@ $$
 \end{aligned}
 $$
 são os [estimadores de máxima verossimilhança](emv2.qmd) para $\mu$ e $\Sigma$, respectivamente. Dessa forma, podemos estimar
-usando a [propriedade de invariância](prop-est.qmd#sec-invaremv) qualquer [quantidade de interesse](quantidade-de-interesse.qmd)
+usando a [propriedade de invariância](prop-est.qmd#sec-invaremv) qualquer [quantidade de interesse](../introducao/quantidade-de-interesse.qmd)
 $g(\theta)$
 
 ### Exemplo

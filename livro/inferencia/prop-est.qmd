@@ -7,7 +7,7 @@ using PythonCall, RCall
 # Propriedades dos estimadores de máxima verossimilhança e de momentos
 
 ## Teorema (da invariância do EMV) {#sec-invaremv}
-Seja $\boldsymbol{X}_n$ [a.a.](populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta.$ Considere
+Seja $\boldsymbol{X}_n$ [a.a.](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta, \theta \in \Theta.$ Considere
 $g:\Theta \rightarrow \mathbb{R}^k$ uma função. Se existe o [EMV](emv2.qmd) para "$\theta$", então
 $g(\hat{\theta}_{\mathrm{MV}}(\boldsymbol{X}_n))$ é o EMV para $g(\theta)$.
 
@@ -50,7 +50,7 @@ no espaço paramétrico.
 
 ## Teorema (do limite central para o EMV) {#sec-tlcemv}
 
-Seja $\boldsymbol{X}_n$ [a.a.](populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta$ tal que as
+Seja $\boldsymbol{X}_n$ [a.a.](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim f_\theta$ tal que as
 [condições de regularidade $C_1:C_9$](cond-regular.qmd) estejam satisfeitas.
 
 Portanto, com $g$ diferenciável com derivada contínua tal que $g'(\theta) \neq 0$,
@@ -109,7 +109,7 @@ $$
 
 ## Teorema (do limite central para o estimador do método de momentos) {#sec-tlcemm}
 
-Seja $\boldsymbol{X}_n$ [a.a.](populacao-e-amostra.qmd#sec-aa) de $X$ tal que $\Theta \subseteq \mathbb{R}$ e $E_\theta(|X|^k) < \infty$
+Seja $\boldsymbol{X}_n$ [a.a.](../introducao/populacao-e-amostra.qmd#sec-aa) de $X$ tal que $\Theta \subseteq \mathbb{R}$ e $E_\theta(|X|^k) < \infty$
 para algum $k \in \mathbb{N} \setminus \{0\}$. Então, o estimador $\hat{\theta}_{\mathrm{MM}}(\boldsymbol{X}_n)$ tal que
 
 $$

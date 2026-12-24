@@ -41,6 +41,7 @@ book:
         # icon: download
   reader-mode: true
   repo-url: https://github.com/GustavoGarone/anotacoes-inferencia
+  repo-subdir: livro
   repo-actions: [edit, source, issue]
   cover-image: assets/images/cover.png
   favicon: assets/images/theta.png
@@ -48,55 +49,55 @@ book:
     - index.qmd
     - part: Introdução à Inferência Frequentista
       chapters:
-        - modelo-estatistico.qmd
-        - populacao-e-amostra.qmd
-        - quantidade-de-interesse.qmd
-        - dist-amostral.qmd
-        - funcao-verossimilhanca.qmd
-        - estatisticas.qmd
-        - estimadores.qmd
-        - eqm-e-vies.qmd
-        - monte-carlo.qmd
-        - emv.qmd
-        - qui-quadrado.qmd
-        - tlc.qmd
-        - estimador-intervalar.qmd
-        - teste-hipotese.qmd
-        - teste-hipotese-duas-pops.qmd
-        - teste-nao-para-media.qmd
-        - tabela-frequencias.qmd
-        - analise-aderencia.qmd
-        - testes-ind-homo.qmd
-        - val-p.qmd
+        - introducao/modelo-estatistico.qmd
+        - introducao/populacao-e-amostra.qmd
+        - introducao/quantidade-de-interesse.qmd
+        - introducao/dist-amostral.qmd
+        - introducao/funcao-verossimilhanca.qmd
+        - introducao/estatisticas.qmd
+        - introducao/estimadores.qmd
+        - introducao/eqm-e-vies.qmd
+        - introducao/monte-carlo.qmd
+        - introducao/emv.qmd
+        - introducao/qui-quadrado.qmd
+        - introducao/tlc.qmd
+        - introducao/estimador-intervalar.qmd
+        - introducao/teste-hipotese.qmd
+        - introducao/teste-hipotese-duas-pops.qmd
+        - introducao/teste-nao-para-media.qmd
+        - introducao/tabela-frequencias.qmd
+        - introducao/analise-aderencia.qmd
+        - introducao/testes-ind-homo.qmd
+        - introducao/val-p.qmd
     - part: Inferência Frequentista
       chapters:
-        - familia-exponencial.qmd
-        - distribuicao-amostral.qmd
-        - estatisticas-suficientes.qmd
-        - estatisticas-ancilares.qmd
-        - estatisticas-completas.qmd
-        - envvum.qmd
-        - escore.qmd
-        - infofisher.qmd
-        - estimadores-eficientes.qmd
-        - estimadores-consistentes.qmd
-        - escolha-estimador.qmd
-        - emv2.qmd
-        - metodo-momentos.qmd
-        - metodo-nr.qmd
-        - cond-regular.qmd
-        - slutsky.qmd
-        - prop-est.qmd
-        - normal-multivariada.qmd
-        - intervalos-confianca.qmd
-        - teste-hipotese2.qmd
-        - teste-neyman-pearson.qmd
-        - tump.qmd
-        - testes-gerais.qmd
-        - val-p2.qmd
-        - wishart.qmd
-        - hotelling.qmd
-        - regiao-confianca-normal.qmd
+        - inferencia/familia-exponencial.qmd
+        - inferencia/distribuicao-amostral.qmd
+        - inferencia/estatisticas-suficientes.qmd
+        - inferencia/estatisticas-ancilares.qmd
+        - inferencia/estatisticas-completas.qmd
+        - inferencia/envvum.qmd
+        - inferencia/escore.qmd
+        - inferencia/infofisher.qmd
+        - inferencia/estimadores-eficientes.qmd
+        - inferencia/estimadores-consistentes.qmd
+        - inferencia/escolha-estimador.qmd
+        - inferencia/emv2.qmd
+        - inferencia/metodo-momentos.qmd
+        - inferencia/metodo-nr.qmd
+        - inferencia/cond-regular.qmd
+        - inferencia/slutsky.qmd
+        - inferencia/prop-est.qmd
+        - inferencia/normal-multivariada.qmd
+        - inferencia/intervalos-confianca.qmd
+        - inferencia/teste-hipotese2.qmd
+        - inferencia/teste-neyman-pearson.qmd
+        - inferencia/tump.qmd
+        - inferencia/testes-gerais.qmd
+        - inferencia/val-p2.qmd
+        - inferencia/wishart.qmd
+        - inferencia/hotelling.qmd
+        - inferencia/regiao-confianca-normal.qmd
     - references.qmd
 bibliography: bibliography/references.bib
 csl: bibliography/associacao-brasileira-de-normas-tecnicas.csl

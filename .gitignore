@@ -3,13 +3,14 @@
 *.log
 
 # Quarto and computation output
-/.quarto/
-/_book/
-/.cache/
-/site_libs/
-/*_files/
-/tikzdesigns/
-/texput.*
+.quarto/
+/_build/
+_book/
+.cache/
+site_libs/
+*_files/
+tikzdesigns/
+texput.*
 /**/*.quarto_ipynb
 
 # Local environments and generated metadata
@@ -17,8 +18,8 @@
 /quarto/
 /.direnv/
 /.CondaPkg/
-/_metadata.yml
-/_environment
+_metadata.yml
+_environment
 /LocalPreferences.toml
 .conform*
 

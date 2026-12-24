@@ -42,5 +42,5 @@ jobs:
           REMOTE_USER: ${{ secrets.SSH_USER }}
           REMOTE_PORT: ${{ secrets.SSH_PORT }}
           TARGET: ${{ secrets.REMOTE_PATH }}
-          SOURCE: "_book/"
+          SOURCE: "_build/_book/"
           ARGS: "-rlgoDzvc --delete"

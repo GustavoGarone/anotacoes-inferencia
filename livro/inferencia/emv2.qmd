@@ -1,23 +1,23 @@
 # Estimador de Máxima Verossimilhança (EMV) - Aprofundamento
 
-Seja $\mathcal{L}_{\boldsymbol{x}_n}(\theta)$ a [função de verossimilhança](funcao-verossimilhanca.qmd) de um [modelo estatístico](modelo-estatistico.qmd).
-Dizemos que $\hat{\theta}_{\mathrm{MV}}(\boldsymbol{X}_n)$ é um [estimador](estimadores.qmd) de máxima verossimilhança se, e somente se,
+Seja $\mathcal{L}_{\boldsymbol{x}_n}(\theta)$ a [função de verossimilhança](../introducao/funcao-verossimilhanca.qmd) de um [modelo estatístico](../introducao/modelo-estatistico.qmd).
+Dizemos que $\hat{\theta}_{\mathrm{MV}}(\boldsymbol{X}_n)$ é um [estimador](../introducao/estimadores.qmd) de máxima verossimilhança se, e somente se,
 $$
 \mathcal{L}_{\boldsymbol{x}_n}(\hat{\theta}_{\mathrm{MV}}(\boldsymbol{x}_n)) \geq \mathcal{L}_{\boldsymbol{x}_n}(\theta),\ \mathrm{q.c.}\ \forall \theta \in \Theta.
 $$
-em que $\boldsymbol{x}_n$ representa uma possível [amostra observada](populacao-e-amostra.qmd#sec-ao).
+em que $\boldsymbol{x}_n$ representa uma possível [amostra observada](../introducao/populacao-e-amostra.qmd#sec-ao).
 
 ::: {.callout-note title="Observação"}
-$\hat{\theta}_{\mathrm{MV}}(\boldsymbol{X}_n)$ é um [estimador](estimadores.qmd).
+$\hat{\theta}_{\mathrm{MV}}(\boldsymbol{X}_n)$ é um [estimador](../introducao/estimadores.qmd).
 
-$\hat{\theta}_{\mathrm{MV}}(\boldsymbol{x}_n)$ é uma [estimativa](estimadores.qmd#sec-estimativa).
+$\hat{\theta}_{\mathrm{MV}}(\boldsymbol{x}_n)$ é uma [estimativa](../introducao/estimadores.qmd#sec-estimativa).
 :::
 
 ## Exemplos
 
 ### Exemplo Uniforme
 
-Seja $\boldsymbol{X}_n$ [a.a.](populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{U}(0,\theta), \theta > 0$. Encontre o EMV.
+Seja $\boldsymbol{X}_n$ [a.a.](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{U}(0,\theta), \theta > 0$. Encontre o EMV.
 
 #### Resposta
 

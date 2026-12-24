@@ -1,6 +1,6 @@
 # Consistência
 
-Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador](estimadores.qmd) (fracamente) consistente para $g(\theta)$ se, e
+Dizemos que $T(\boldsymbol{X}_n)$ é um [estimador](../introducao/estimadores.qmd) (fracamente) consistente para $g(\theta)$ se, e
 somente se, para cada $\epsilon > 0$ fixo,
 
 $$
@@ -62,7 +62,7 @@ $$
 
 ## Teorema (da relação com o EQM)
 
-Seja $T(\boldsymbol{X}_n)$ um estimador para $g(\theta) \in \mathbb{R}$ tal que o [Erro Quadrático Médio](eqm-e-vies.qmd)
+Seja $T(\boldsymbol{X}_n)$ um estimador para $g(\theta) \in \mathbb{R}$ tal que o [Erro Quadrático Médio](../introducao/eqm-e-vies.qmd)
 $$
 \mathrm{EQM}_\theta(T(\boldsymbol{X}_n), g(\theta)) = E_\theta[(T(\boldsymbol{X}_n) - g(\theta))^2]
 $$
@@ -98,7 +98,7 @@ Disso, temos que, se $T(\pmb{X}_n)$ for [assintoticamente eficiente](estimadores
 
 ### Exemplo Bernoulli
 
-Seja $\pmb{X}_n$ [amostra aleatória](populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{Ber}(\theta), \theta \in \Theta = (0,1)$.
+Seja $\pmb{X}_n$ [amostra aleatória](../introducao/populacao-e-amostra.qmd#sec-aa) de $X\sim \mathrm{Ber}(\theta), \theta \in \Theta = (0,1)$.
 Mostre que $T(\pmb{X}_n)=\bar{X}$ é consistente para $g(\theta) = \theta$.
 
 #### Resposta

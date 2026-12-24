@@ -375,7 +375,7 @@ amostragem, etc) também sejam verdadeiras, encontrar valores tão ou mais
 extremos que os observados.
 
 Essa discussão será retomada e aprofundada quando discutirmos
-[testes de hipótese mais complexos](teste-hipotese2.qmd).
+[testes de hipótese mais complexos](../inferencia/teste-hipotese2.qmd).
 :::
 
 <!-- :::{.callout-caution title="Limitações do valor-$p$"} -->
