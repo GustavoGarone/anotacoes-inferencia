@@ -23,6 +23,7 @@ jobs:
         with:
           oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
           audience: ${{ secrets.TS_AUDIENCE }}
+          ping: ${{ secrets.SSH_HOST }}
           tags: tag:ci
 
       - name: Checkout
